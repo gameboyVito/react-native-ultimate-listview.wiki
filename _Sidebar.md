@@ -1,4 +1,4 @@
-* [Home](https://github.com/gameboyVito/react-native-ultimate-listview/wiki)
+* [Overview](https://github.com/gameboyVito/react-native-ultimate-listview/wiki)
 * [Installation](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Installation)
 * [Upgrade](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Upgrade)
 * [Usage](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Usage)
