@@ -15,7 +15,7 @@
 | refreshableProgressBackgroundColor | 'white'                            | string | android only                             |
 | refreshableSize                    | undefined                          | string | "small" or "large"                       |
 | refreshableTintColor               | 'lightgray'                        | string | ios only                                 |
-| renderRefreshControl               | null                               | func   | Customize your own View of the RefreshControl |
+| customRefreshControl               | null                               | func   | Customize your own View of the RefreshControl. It takes two callbacks `renderRefreshControl = (isRefreshing, onRefresh) => { your code }` |
 
 
 
