@@ -7,10 +7,8 @@ import UltimateListView from "react-native-ultimate-listview";
 export default class Example extends Component {
 
     sleep = (time) => {
-        return new Promise(function (resolve, reject) {
-            setTimeout(function () {
-                resolve();
-            }, time);
+        return new Promise(resolve => {
+            setTimeout(() => resolve(), time);
         })
     };
 
@@ -53,8 +51,7 @@ export default class Example extends Component {
     render() {
         return (           
           <UltimateListView
-            onFetch={this.onFetch}
-            enableEmptySections
+            onFetch={this.onFetch}        
             refreshableMode="advanced" // or 'basic' to distinguish diffrent RefreshView
 
             //----Normal Mode----
