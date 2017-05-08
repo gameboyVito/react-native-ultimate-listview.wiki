@@ -3,4 +3,9 @@ If you are using `npm shrinkwrap` to lock your current dependencies, please make
 ```
 $ npm update react-native-ultimate-listview --save
 ```
+or
+
+```
+$ yarn upgrade react-native-ultimate-listview
+```
 
