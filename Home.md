@@ -17,6 +17,21 @@ This is an **enhanced FlatList** with all excellent extra features, which are no
 - However, if you have a long list to display and suffer from memory leaking,  I highly recommend you to use **FlatList** inseated of the poor perforamce ListView
 - SectionHeader is only supported on ListView with basic RefreshControl​
 
+# Installation
+1. First of all, install this module from NPM
+   ```
+   $ npm install react-native-ultimate-listview --save
+   ```
+   or
+   ```
+   $ yarn add react-native-ultimate-listview
+   ```
+   
+2. Then, import it into your project.
+   ```
+   import UltimateListView from "react-native-ultimate-listview";
+   ```
+
 # Contribution
 
 gameboyVito
