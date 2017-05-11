@@ -8,3 +8,4 @@
 * [Pagination API](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Pagination-API)
 * [Methods API](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Methods-API)
 * [Swipable Tip](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/Swipable-Row)
+* [Change Log](https://github.com/gameboyVito/react-native-ultimate-listview/wiki/ChangeLog)
