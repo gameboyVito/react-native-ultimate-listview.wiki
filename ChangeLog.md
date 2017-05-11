@@ -1,4 +1,4 @@
-### What's new in the ^3.0.0 (Breaking Changes)
+### 3.0.0 (Breaking Changes)
 
 - Migrated to support **react-native 0.43** or above
 - Supported both of **FlatList** and **ListView**
@@ -8,7 +8,7 @@
 - In the FlatList, to use grid-view layout, only need to set `gridColumn` & `rowContainerStyle`
 - In the ListView, only the `gridColumn` is required, and you can also set `cellContainerStyle
 
-### What's new in the 2.0 ? (Breaking Changes)
+### 2.0.0 (Breaking Changes)
 
 - Added an advanced version of RefreshView and kept the RefreshControl as a basic version
 - Updated the RefreshView API
