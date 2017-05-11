@@ -11,6 +11,7 @@
 
 | Props                              | Default                            | Type   | Description                              |
 | ---------------------------------- | ---------------------------------- | ------ | ---------------------------------------- |
+| refreshableTitle                | null | string  |  The default placeholder of the refreshControl                            |
 | refreshableColors                  | ['dimgray', 'tomato', 'limegreen'] | array  | android only                             |
 | refreshableProgressBackgroundColor | 'white'                            | string | android only                             |
 | refreshableSize                    | undefined                          | string | "small" or "large"                       |
