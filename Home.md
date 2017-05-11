@@ -32,6 +32,19 @@ This is an **enhanced FlatList** with all excellent extra features, which are no
    import UltimateListView from "react-native-ultimate-listview";
    ```
 
+# Upgrade
+If you are using `npm shrinkwrap` to lock your current dependencies, please make sure you type `--save` to overwrite your `npm-shrinkwrap.json` file. However, I highly recommend you to use `yarn` to manage your dependency.
+
+```
+$ npm update react-native-ultimate-listview --save
+```
+or
+
+```
+$ yarn upgrade react-native-ultimate-listview
+```
+
+
 # Contribution
 
 gameboyVito
