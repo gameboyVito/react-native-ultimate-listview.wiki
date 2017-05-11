@@ -1,4 +1,10 @@
-### Customize ListView
+### General
+
+| Prop                    | Default | Type | Description                              |
+| ----------------------- | ------- | ---- | ---------------------------------------- |
+| legacyImplementation    | false    | bool | Set this to true to enable lagacy ListView implemantation, if you do not want to use **FlatList**  |
+
+### ListView
 
 | Prop                    | Default | Type | Description                              |
 | ----------------------- | ------- | ---- | ---------------------------------------- |
@@ -10,4 +16,12 @@
 | paginationWaitingView   | null    | func | This view will be displayed when you are loading more data from the server. It should be the FooterView of the ListView. By default, it will show a loading spinner |
 | emptyView               | null    | func | If there is no data while you are trying to fetch data from the server at the first time, this view will be displayed |
 | separator               | null    | any  | true, false, func. You can set it to *true* to display the separator in the default style, or *false* to hide the separator. And, you can customise it by passing your own View Component |
+
+### GridView
+
+| Props      | Default  | Type   | Description                              |
+| ---------- | -------- | ------ | ---------------------------------------- |
+| gridColumn | 1        | number | Set it to be larger than 1 to enable grid layout |
+| cellContainerStyle  | null | object | Customised your cell style when you are using grid layout in your ListView. This prop only works on **ListView**             |
+| rowContainerStyle  | null | object | Customised your cell style when you are using grid layout in your FlatList. This prop only works on **FlatList**             |
 
