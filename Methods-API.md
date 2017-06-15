@@ -2,7 +2,7 @@
 
 | Name                                  | Params                       | Types              | Description                              |
 | ------------------------------------- | ---------------------------- | ------------------ | ---------------------------------------- |
-| scrollTo(option)                      | {x: 0; y: 0; animated: true} | object             | Manaually scroll the listview to a specified position
+| scrollToIndex(option)                      | {x: 0; y: 0; animated: true} | object             | Manaually scroll the listview to a specified position
 | scrollToEnd(option)                   | {animated: true}             | object             | Manually scroll the listview to the end
 | getPage()                             | -                            | -                  | Get page                                 |
 | setPage(page)                         | page                         | number             | Set page                                 |
