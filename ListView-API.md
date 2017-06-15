@@ -21,7 +21,6 @@
 
 | Props      | Default  | Type   | Description                              |
 | ---------- | -------- | ------ | ---------------------------------------- |
-| gridColumn | 1        | number | Set it to be larger than 1 to enable grid layout |
-| cellContainerStyle  | null | object | Customised your cell style when you are using grid layout in your ListView. This prop only works on **ListView**             |
-| rowContainerStyle  | null | object | Customised your cell style when you are using grid layout in your FlatList. This prop only works on **FlatList**             |
+| numColumns | 1        | number | Set it to be larger than 1 to enable grid layout |
+| columnWrapperStyle  | null | object | Customised your cell style when you are using grid layout in your FlatList. This prop only works on **FlatList**             |
 
