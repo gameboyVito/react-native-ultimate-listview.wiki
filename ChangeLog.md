@@ -1,3 +1,17 @@
+### 3.1.1 (Breaking Changes)
+
+- removed all codes related to ListView
+- keep FlatList simple but robust
+- lengecyImplementation won't work anymore
+- last stable version supports ListView is: v3.0.2
+- Updated props:
+- `rowContainerStyle` -> `columnWrapperStyle`
+- `gridColumns` -> `numColumns`
+- `headerView` -> `header`
+- `rowView` -> `item`
+- updated methods:
+- `scrollTo` -> `scrollToIndex`
+
 ### 3.0.0 (Breaking Changes)
 
 - Migrated to support **react-native 0.43** or above
