@@ -9,11 +9,8 @@ Example:
 <UltimateListView
   keyExtractor={(item, index) => `${this.state.layout} - ${item}`}  //this is required when you are using FlatList
   refreshableMode="advanced" //basic or advanced
-
- //-------FlatList--------
- item={this.renderItem}  //this takes two params (item, index)
- numColumns={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
- //-----------------------
+  item={this.renderItem}  //this takes two params (item, index)
+  numColumns={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
 />
 ```
 
