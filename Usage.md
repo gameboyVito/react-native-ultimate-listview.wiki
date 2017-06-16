@@ -6,11 +6,7 @@ import UltimateListView from "react-native-ultimate-listview";
 
 export default class Example extends Component {
 
-    sleep = (time) => {
-        return new Promise(resolve => {
-            setTimeout(() => resolve(), time);
-        })
-    };
+    sleep = (time) => new Promise(resolve => setTimeout(() => resolve(), time));
 
     onFetch = async(page = 1, startFetch, abortFetch) => {
         try {
@@ -36,7 +32,7 @@ export default class Example extends Component {
         }     
     };
 
-    renderItem = (item, index) => {
+    renderItem = (item, index, separator) => {
         //write your own layout in list view
     };
 
@@ -47,31 +43,16 @@ export default class Example extends Component {
     render() {
         return (           
           <UltimateListView
-              ref={(ref) => this.listView = ref}
-              key={this.state.layout} //this is important to distinguish different FlatList
+              ref={(ref) => this.listView = ref}             
               onFetch={this.onFetch}
               keyExtractor={(item, index) => `${this.state.layout} - ${item}`}  //this is required when you are using FlatList
               refreshableMode="advanced" //basic or advanced
-
-              //-------FlatList--------
-              rowView={this.renderItem}  //this takes two params (item, index)
-              gridColumn={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
-              rowContainerStyle={{height: 120}}  //use this line to customise style of each row in FlatList, only work when gridColumn > 1
-              //-----------------------
-
-
-             //----Legacy ListView----
-             //legacyImplementation //uncomment it to use the old fashion ListView (poor performance)
-             //rowView={this.renderRowView}  //this takes three params (rowData, sectionID, rowID)
-             //gridColumn={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
-             //cellContainerStyle={{width: width / 3, height: width / 3}}  //use this line to customise style of each cell
-             //-----------------------
-
+              item={this.renderItem}  //this takes two params (item, index)
+              numColumn={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
 
              //----Extra Config----
-             headerView={this.renderHeaderView}
-             paginationFetchingView={this.renderPaginationFetchingView}
-             //sectionHeaderView={this.renderSectionHeaderView}   //not supported on FlatList
+             header={this.renderHeaderView}
+             paginationFetchingView={this.renderPaginationFetchingView}           
              //paginationFetchingView={this.renderPaginationFetchingView}
              //paginationAllLoadedView={this.renderPaginationAllLoadedView}
              //paginationWaitingView={this.renderPaginationWaitingView}
