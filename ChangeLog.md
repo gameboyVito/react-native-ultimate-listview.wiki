@@ -1,3 +1,10 @@
+### 3.1.2
+- optimized the code and removed redundant statements
+- updated README
+- fixed emptyView shows at the first loading
+- fixed columnWrapperStyle
+- add a default key to FlatList to avoid error when changing the numColumns at the runtime
+
 ### 3.1.1 (Breaking Changes)
 
 - removed all codes related to ListView
