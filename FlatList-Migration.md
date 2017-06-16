@@ -11,9 +11,8 @@ Example:
   refreshableMode="advanced" //basic or advanced
 
  //-------FlatList--------
- rowView={this.renderItem}  //this takes two params (item, index)
- gridColumn={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
- rowContainerStyle={{height: 120}}  //use this line to customise style of each row in FlatList, only work when gridColumn > 1
+ item={this.renderItem}  //this takes two params (item, index)
+ numColumns={this.state.layout === 'list' ? 1 : 3} //to use grid layout, simply set gridColumn > 1
  //-----------------------
 />
 ```
