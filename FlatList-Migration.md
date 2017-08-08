@@ -2,7 +2,7 @@ There are only a few steps to migrate to **FlatList**
 
 * Make sure your `itemComponent` extends to `PureComponent` instead of `Component`
 * Make sure you have `keyExtractor`, this is important to render your item quickly
-* If you want to use grid layout, just set `numColumns` and `columnWrapperStyle` to build your layout
+* If you want to use grid layout, just set `numColumns > 1` to build your new layout
 
 Example:
 ```
