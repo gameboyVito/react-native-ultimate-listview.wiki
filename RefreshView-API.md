@@ -24,13 +24,16 @@
 
 | Props                      | Default               | Type   | Description                              |
 | -------------------------- | --------------------- | ------ | ---------------------------------------- |
-| refreshableTitlePull       | 'Pull To Refresh'     | string | The default placeholder of the refreshView |
-| refreshableTitleRelease    | 'Release To Refresh'  | string | When you drag down the list, the refreshable title will be changed |
-| refreshableTitleRefreshing | 'Refreshing...'       | string | During the network fetching, the refreshable title will be changed |
+| refreshableTitlePull       | 'Pull to refresh'     | string | The default placeholder of the refreshView |
+| refreshableTitleRelease    | 'Release to load'  | string | When you drag down the list, the refreshable title will be changed |
+| refreshableTitleRefreshing | 'Loading...'       | string | During the network fetching, the refreshable title will be changed |
 | customRefreshView          | null                  | func   | You can use this props to pass your own custom view to replace the default one. |
-| customRefreshViewHeight    | 90                    | number | You can set the height of your custom refreshView when you passing your own component. |
+| refreshViewStyle          | null                  | object   | You can style the refreshView. Make sure your refreshViewHeight is set correctly. Be careful, you need to set both of top and height style for iOS, while only height style need to be set on Android. More details, please see the Example. |
+| refreshViewHeight    | 80                    | number | You can set the correct height of your refreshView when you set refreshViewStyle, see above |
 | displayDate                | true                  | bool   | Whether display the default date string at  the refreshView or not |
 | dateFormat                 | 'yyyy-MM-dd hh:mm'    | string | The date format you want to use          |
-| dateTitle                  | 'Last updated time: ' | string | The date title right beside the date text |
-| arrowImage                 | Base64 url            | string | You can pass your own arrow image to this props, but be careful, it can only be a **base64 url** or a **network url**. |
+| dateTitle                  | 'Last updated: ' | string | The date title right beside the date text |
+| dateStyle           | null            | object | You can style your date text |
+| arrowImageSource           | require('./downArrow.png')            | object | You can pass your own imageSource to this props |
+| arrowImageStyle           | null            | object | You can style your arrow image |
 
