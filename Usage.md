@@ -1,8 +1,23 @@
-### Basic version:
+# Basic version:
+
+### UltimateRefreshView
 ```
 import React, {Component} from "react";
 import {StyleSheet, View, Alert, Text, TouchableOpacity} from "react-native";
-import UltimateListView from "react-native-ultimate-listview";
+import {UltimateRefreshView} from "react-native-ultimate-listview";
+
+export default class Example extends Component {
+    <UltimateRefreshView onRefresh={this.onRefresh}>
+         <YourView/>
+    </UltimateRefreshView>
+}
+```
+
+### UltimateListView
+```
+import React, {Component} from "react";
+import {StyleSheet, View, Alert, Text, TouchableOpacity} from "react-native";
+import {UltimateListView} from "react-native-ultimate-listview";
 
 export default class Example extends Component {
 
@@ -65,4 +80,4 @@ export default class Example extends Component {
 ```
 
 ### If you want to explore the full potential of this package, please take a look at this example.
-* [example](https://github.com/gameboyVito/react-native-ultimate-listview/tree/master/Example) - Example project showing the best practice use of this package
+* [Example](https://github.com/gameboyVito/react-native-ultimate-listview/tree/master/Example) - Example project showing the best practice use of this package
